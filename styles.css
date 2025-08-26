@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* This is a comment */
+/*  
+THis 
+is
+multline
+
+*/
+
+body {
+    font-family: "Press Start 2P", system-ui;
+    background-color: black;
+}
+
+header {
+    background-color: #333;
+    padding: 10px 20px;
+    border-bottom: solid 3px #ff00ff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 1.5em;
+    color: #00ff00;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+    font-size: .7em;
+}
+
+nav a {
+    color: #ff00ff;
+    text-decoration: none;
+}
+
+.profile-section {
+    padding: 40px 0;
+}
+
+.profile-card, .skill-card {
+    background-color: #333;
+    border: 5px solid #00ff00;
+    padding: 20px;
+    width: 80%;
+    margin: auto;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 8px 8px #ff00ff;
+    /* flex-wrap: wrap; */
+}
+
+.profile-pic {
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    border: 2px dotted #00ff00;
+}
+
+.bio {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 60%;
+}
+
+h2 {
+    color: #ff00ff;
+    text-shadow: 1px 1px 5px #00ff00;
+}
+
+.bio p {
+    font-size: .7em;
+    color: #fff;
+}
+
+.skill-card {
+    flex-direction: column;
+}
+
+.skill-card ul {
+    list-style-type: "🎮 ";
+    font-size: .5em;
+    color: white;
+}
+
+footer {
+    font-size: .3em;
+    color: #00ff00;
+    border-top: 3px solid #ff00ff;
+    margin-top: 40px;
+    padding: 20px;
+    text-align: center;
+}
